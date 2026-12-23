@@ -1,0 +1,34 @@
+/.venv/
+/dev/
+/debug.log
+/web/dist/
+/build/
+/dist/
+/output/
+/*.spec
+/Z1-settings.json
+/Z1 HDRI.exe
+__pycache__/
+*.pyc
+
+# Local notes, desktop tool and generated standalone copy
+/README.local.md
+/Z1 HDRI.html
+/app.py
+/build.py
+/engine.py
+/requirements.txt
+/stitch.py
+/test_z1.py
+/z1raw.py
+
+# Photos, renders and camera metadata
+*.[dD][nN][gG]
+*.[eE][xX][rR]
+*.[hH][dD][rR]
+*.[xX][mM][pP]
+*.zip
+*.log
+.env
+.env.*
+node_modules/
